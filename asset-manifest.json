@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/workout-plan/static/css/main.3fcc496c.css",
+    "main.js": "/workout-plan/static/js/main.397bf172.js",
+    "index.html": "/workout-plan/index.html",
+    "main.3fcc496c.css.map": "/workout-plan/static/css/main.3fcc496c.css.map",
+    "main.397bf172.js.map": "/workout-plan/static/js/main.397bf172.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3fcc496c.css",
+    "static/js/main.397bf172.js"
+  ]
+}
